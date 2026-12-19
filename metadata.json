@@ -1,0 +1,6 @@
+{
+  "name": "SolaVessel",
+  "description": "Recyclable paper pulp, bamboo, and sugarcane drinkware storefront with eco-impact tracking, order confirmation, and Eco-Rewards wallet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

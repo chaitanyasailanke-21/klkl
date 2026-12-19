@@ -1,0 +1,781 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SolaVessel — Product Detail &amp; Eco-Impact</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ee4c90febdb0c56d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#B84A39',
+        'light-primary': '#33450D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4A5D23',
+        'light-on-primary-container': '#BED58E',
+        'light-secondary': '#A43B2C',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FD7D69',
+        'light-on-secondary-container': '#71160B',
+        'light-tertiary': '#5A3059',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#744772',
+        'light-on-tertiary-container': '#F3BBED',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9F4',
+        'light-on-background': '#1B1C19',
+        'light-surface': '#FBF9F4',
+        'light-surface-dim': '#DBDAD5',
+        'light-surface-bright': '#FBF9F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3EE',
+        'light-surface-container': '#F0EEE9',
+        'light-surface-container-high': '#EAE8E3',
+        'light-surface-container-highest': '#E4E2DD',
+        'light-on-surface': '#1B1C19',
+        'light-surface-variant': '#E2E4D4',
+        'light-on-surface-variant': '#45483C',
+        'light-outline': '#76786B',
+        'light-outline-variant': '#C6C8B8',
+        'light-inverse-surface': '#30312E',
+        'light-inverse-on-surface': '#F2F1EC',
+        'light-inverse-primary': '#B8CF88',
+        'dark-primary': '#B8CF88',
+        'dark-on-primary': '#253600',
+        'dark-primary-container': '#4A5D23',
+        'dark-on-primary-container': '#BED58E',
+        'dark-secondary': '#FFB4A7',
+        'dark-on-secondary': '#640C04',
+        'dark-secondary-container': '#842417',
+        'dark-on-secondary-container': '#FF9A89',
+        'dark-tertiary': '#EDB5E7',
+        'dark-on-tertiary': '#492149',
+        'dark-tertiary-container': '#744772',
+        'dark-on-tertiary-container': '#F3BBED',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131411',
+        'dark-on-background': '#E4E2DD',
+        'dark-surface': '#131411',
+        'dark-surface-dim': '#131411',
+        'dark-surface-bright': '#393936',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1B1C19',
+        'dark-surface-container': '#1F201D',
+        'dark-surface-container-high': '#2A2A27',
+        'dark-surface-container-highest': '#343532',
+        'dark-on-surface': '#E4E2DD',
+        'dark-surface-variant': '#45483C',
+        'dark-on-surface-variant': '#C6C8B8',
+        'dark-outline': '#8F9284',
+        'dark-outline-variant': '#45483C',
+        'dark-inverse-surface': '#E4E2DD',
+        'dark-inverse-on-surface': '#30312E',
+        'dark-inverse-primary': '#52652A',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '4px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Newsreader"', 'sans-serif'],
+        'headline': ['"Newsreader"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Compact Top Bar (Shell Parity) -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin h-16 flex items-center justify-between gap-gutter-lg">
+        <a href="../storefront-home/SolaVesselStorefront.html" class="inline-flex items-center gap-gutter-sm text-light-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded">
+          <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">eco</span>
+          <span class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">SolaVessel</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="../storefront-home/SolaVesselStorefront.html#vessels" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Vessels</span>
+          </a>
+          <a href="#eco-impact" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-1">
+            <span data-design-text-token="label-lg">Eco-impact</span>
+          </a>
+          <a href="#composition" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Composition</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <button id="bag-toggle-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open shopping bag" aria-expanded="false" aria-controls="bag-drawer" class="relative inline-flex items-center gap-gutter-xs px-gutter-md h-10 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+            <span class="font-label text-label-md" data-design-text-token="label-md">Bag</span>
+            <span id="bag-count-badge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-5 h-5 px-1.5 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-sm tabular-nums">
+              <span id="bag-count-text" data-design-text-token="label-sm">0</span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Contextual Back Navigation -->
+      <div class="max-w-7xl mx-auto px-page-margin pt-gutter-lg">
+        <a href="../storefront-home/SolaVesselStorefront.html" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          <span data-design-text-token="label-md">Back to all vessels</span>
+        </a>
+      </div>
+
+      <!-- Product Detail Split -->
+      <section class="max-w-7xl mx-auto px-page-margin py-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <!-- Left: Product Gallery & Vessel Switcher -->
+        <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+          <figure class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-sm">
+            <img id="detail-image" src="https://lh3.googleusercontent.com/aida/ALJJyrDs7lKDENDQG1Xn8C5x_kz3oT1_eI5QbjaU7xnXrIwYm0edfIEGnidwAOY3tUrNI_K3Dbg7XdBkG_RBCYjXCc5bSYyC_P9G4zajkt1oPX3esm4wI0O_ZlSAuMCuKxVF7X0HWX0UiTmmXtzlVZH8p8zzITHXSI8uuQenwbvNoQw4dI01qv5X6ZZytGMnOvNH1peb7hc4hHg3EGeo4djSN54T8Zzasu_VTPZTNhBJyHH-R4hT7-oA" alt="Daily Field Bottle 500 ml crafted from pressed bamboo and unbleached paper pulp" class="w-full aspect-[4/3] object-cover rounded-sm" data-stitch-original-src="9bb9bcc7653ddae7===../../images/bottle_500ml.jpg">
+          </figure>
+
+          <div class="grid grid-cols-3 gap-gutter-sm">
+            <button type="button" data-vessel="500ml" class="vessel-thumb bg-light-surface-container-lowest border border-light-primary rounded p-gutter-xs flex flex-col gap-gutter-xs text-left transition-colors duration-state-change">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDs7lKDENDQG1Xn8C5x_kz3oT1_eI5QbjaU7xnXrIwYm0edfIEGnidwAOY3tUrNI_K3Dbg7XdBkG_RBCYjXCc5bSYyC_P9G4zajkt1oPX3esm4wI0O_ZlSAuMCuKxVF7X0HWX0UiTmmXtzlVZH8p8zzITHXSI8uuQenwbvNoQw4dI01qv5X6ZZytGMnOvNH1peb7hc4hHg3EGeo4djSN54T8Zzasu_VTPZTNhBJyHH-R4hT7-oA" alt="500 ml bottle" class="w-full aspect-[4/3] object-cover rounded-sm" data-stitch-original-src="9bb9bcc7653ddae7===../../images/bottle_500ml.jpg">
+              <span class="font-mono text-mono-md text-light-on-surface px-1 tabular-nums" data-design-text-token="mono-md">500 ml Bottle</span>
+            </button>
+
+            <button type="button" data-vessel="1l" class="vessel-thumb bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary rounded p-gutter-xs flex flex-col gap-gutter-xs text-left transition-colors duration-state-change">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAydPUxJkmRNCp0cz6zI6ALnPiJv9angyYBAMdYVBldR58HN5FEb7TxYD8dk-MFR5ZvoGPU1zUK3VpiI_gzXqdjQdQ-KRARq1gb7lH46piX5CMuzLVpx9L0wJJGyF6leBKHGUCJNjLldaJoLSLojfY18yorDVXsWwR3XzJeGVWfwuUpup9KBpafR8_OL2TfR98Tk-XCysAonI99jprTVSjDw165SA8UOvO7uzdRYeyKsNaT" alt="1 L bottle" class="w-full aspect-[4/3] object-cover rounded-sm" data-stitch-original-src="71c6371116a9d943===../../images/bottle_1l.jpg">
+              <span class="font-mono text-mono-md text-light-on-surface-variant px-1 tabular-nums" data-design-text-token="mono-md">1 L Bottle</span>
+            </button>
+
+            <button type="button" data-vessel="cups" class="vessel-thumb bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary rounded p-gutter-xs flex flex-col gap-gutter-xs text-left transition-colors duration-state-change">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAZ8z9cT81iNDys7Z-Yp_dcSH7D6JMt_FA3Tcs0hYOkSsIPIrW8DMyRSYqcoa8_Bg_RHM7YgpH-pwPn3OOW1GU7qfIlqnVLjAW4FGbNm3sr68XF24Rks7po_AxRfPW6E4rsxFIUMFxvJgFuaaZXHjXlY0JGGzKuwODZB5ddX2Hq1D9Y2_TeXWMm4Vb5ByObnOFyRgoizRThvl1gqSD-z5wEJfd8h9r3s7L5QBP5jJWY7LPVdEvTLbR1jbtw" alt="Paper coffee cups" class="w-full aspect-[4/3] object-cover rounded-sm" data-stitch-original-src="53c9d3b75b39d682===../../images/paper_coffee_cups.jpg">
+              <span class="font-mono text-mono-md text-light-on-surface-variant px-1 tabular-nums" data-design-text-token="mono-md">12 oz Cups</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right: Product Specs & Purchase Controls -->
+        <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-1 rounded bg-light-surface-variant text-light-on-surface-variant border border-light-outline-variant font-label text-label-sm">
+                <span class="material-symbols-outlined text-body-sm text-light-primary" aria-hidden="true">recycling</span>
+                <span data-design-text-token="label-sm">100% Curbside Recyclable</span>
+              </span>
+              <span class="font-mono text-mono-md text-light-on-surface-variant" id="detail-origin-tag" data-design-text-token="mono-md">Bamboo &amp; Paper Pulp</span>
+            </div>
+
+            <h1 id="detail-title" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+              Daily Field Bottle — 500 ml
+            </h1>
+
+            <div class="flex items-baseline gap-gutter-md">
+              <span id="detail-price" class="font-mono text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">₹30</span>
+              <span id="detail-spec-line" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">142 g · 120+ washes · Leakproof cork cap</span>
+            </div>
+
+            <p id="detail-desc" class="font-body text-body-lg text-light-on-surface-variant text-pretty pt-gutter-xs" data-design-text-token="body-lg">
+              Compact commuter vessel heat-pressed from unbleached paper pulp and bamboo fiber. Designed to replace hundreds of single-use plastic bottles, then repulp cleanly in standard paper recycling.
+            </p>
+          </div>
+
+          <!-- Variant Selector -->
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Select vessel</span>
+            <div class="grid grid-cols-3 gap-gutter-sm">
+              <button type="button" data-vessel="500ml" class="vessel-pill px-gutter-md py-2.5 rounded border border-light-primary bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change">
+                <span data-design-text-token="label-md">500 ml Bottle</span>
+              </button>
+              <button type="button" data-vessel="1l" class="vessel-pill px-gutter-md py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:border-light-primary font-label text-label-md transition-colors duration-state-change">
+                <span data-design-text-token="label-md">1 L Bottle</span>
+              </button>
+              <button type="button" data-vessel="cups" class="vessel-pill px-gutter-md py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:border-light-primary font-label text-label-md transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Cups (6-pack)</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Quantity + Add to Bag -->
+          <div class="flex items-center gap-gutter-md pt-gutter-xs">
+            <div class="inline-flex items-center border border-light-outline-variant rounded bg-light-surface-container-lowest">
+              <button id="qty-dec" type="button" aria-label="Decrease quantity" class="w-10 h-11 inline-flex items-center justify-center text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">remove</span>
+              </button>
+              <span id="qty-value" class="w-10 text-center font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">1</span>
+              <button id="qty-inc" type="button" aria-label="Increase quantity" class="w-10 h-11 inline-flex items-center justify-center text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+              </button>
+            </div>
+
+            <button id="detail-add-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="flex-1 inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg border border-light-primary hover:bg-light-primary-container transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+              <span id="detail-add-label" data-design-text-token="label-lg">Add to bag — ₹30</span>
+            </button>
+          </div>
+
+          <!-- 4-Cell Architectural Specs -->
+          <div class="grid grid-cols-2 border border-light-outline-variant rounded bg-light-surface-container-lowest divide-x divide-y divide-light-outline-variant">
+            <div class="p-gutter-md flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Dimensions</span>
+              <span id="spec-dims" class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">195 × 68 mm</span>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Lining</span>
+              <span id="spec-lining" class="font-mono text-mono-md text-light-on-surface" data-design-text-token="mono-md">Plant-wax (PFAS-free)</span>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Care</span>
+              <span id="spec-care" class="font-mono text-mono-md text-light-on-surface" data-design-text-token="mono-md">Warm hand wash</span>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">End of life</span>
+              <span id="spec-eol" class="font-mono text-mono-md text-light-on-surface" data-design-text-token="mono-md">Paper bin / compost</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Eco-Impact Section -->
+      <section id="eco-impact" class="border-t border-b border-light-outline-variant bg-light-surface-container-low">
+        <div class="max-w-7xl mx-auto px-page-margin py-12 lg:py-section flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+                Measured eco-impact
+              </h2>
+              <p class="font-body text-body-md text-light-on-surface-variant max-w-prose" data-design-text-token="body-md">
+                Estimated savings when replacing single-use plastic bottles or poly-lined disposable cups with one reusable plant-fiber vessel.
+              </p>
+            </div>
+
+            <!-- Timeframe Switcher -->
+            <div class="inline-flex items-center gap-gutter-xs p-1 rounded bg-light-surface-container border border-light-outline-variant self-start">
+              <button type="button" data-horizon="1m" class="horizon-btn px-gutter-md py-1.5 rounded-sm text-light-on-surface-variant font-label text-label-md transition-colors duration-state-change">
+                <span data-design-text-token="label-md">1 Month</span>
+              </button>
+              <button type="button" data-horizon="6m" class="horizon-btn px-gutter-md py-1.5 rounded-sm text-light-on-surface-variant font-label text-label-md transition-colors duration-state-change">
+                <span data-design-text-token="label-md">6 Months</span>
+              </button>
+              <button type="button" data-horizon="1y" class="horizon-btn px-gutter-md py-1.5 rounded-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md transition-colors duration-state-change">
+                <span data-design-text-token="label-md">1 Year</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Single-use items avoided</span>
+              <span id="impact-avoided" class="font-headline text-display-lg text-light-primary tabular-nums" data-design-text-token="display-lg">180</span>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Based on 15 refills or coffees per month.</p>
+            </div>
+
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Plastic waste prevented</span>
+              <span id="impact-plastic" class="font-headline text-display-lg text-light-primary tabular-nums" data-design-text-token="display-lg">3.6 kg</span>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Zero PET bottles or polyethylene cup liners sent to landfill.</p>
+            </div>
+
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Carbon footprint reduction</span>
+              <span id="impact-carbon" class="font-headline text-display-lg text-light-secondary tabular-nums" data-design-text-token="display-lg">68%</span>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Lower lifecycle CO₂e vs. virgin plastic or aluminum alternatives.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Material Composition & End-of-Life -->
+      <section id="composition" class="max-w-7xl mx-auto px-page-margin py-12 lg:py-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <div class="lg:col-span-5 flex flex-col gap-gutter-sm">
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+            Raw material breakdown
+          </h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Every gram is traceable to agricultural or post-consumer plant fiber, bound with steam pressure and plant-derived wax.
+          </p>
+        </div>
+
+        <div class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Unbleached Paper Pulp</span>
+                <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">55%</span>
+              </div>
+              <div class="w-full h-2.5 bg-light-surface-container rounded-sm overflow-hidden">
+                <div class="h-full bg-light-primary w-[55%]"></div>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Post-consumer &amp; FSC-certified pulp providing core wall thickness and repulpability.</p>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Pressed Bamboo &amp; Sugarcane Bagasse</span>
+                <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">35%</span>
+              </div>
+              <div class="w-full h-2.5 bg-light-surface-container rounded-sm overflow-hidden">
+                <div class="h-full bg-light-primary-container w-[35%]"></div>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Long cane and bamboo fibers add rigidity, impact resistance, and thermal insulation.</p>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Plant-Wax Barrier &amp; Natural Cork Seal</span>
+                <span class="font-mono text-mono-md text-light-secondary tabular-nums" data-design-text-token="mono-md">10%</span>
+              </div>
+              <div class="w-full h-2.5 bg-light-surface-container rounded-sm overflow-hidden">
+                <div class="h-full bg-light-secondary w-[10%]"></div>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Carnauba and beeswax-free botanical barrier prevents moisture soak without synthetic plastics.</p>
+            </div>
+          </div>
+
+          <div class="pt-gutter-md border-t border-light-outline-variant flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg text-light-primary mt-0.5" aria-hidden="true">compost</span>
+            <div>
+              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">End-of-life instructions</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                Remove the natural cork gasket for home compost, then place the vessel body directly into your curbside paper recycling bin.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4: How Each Vessel Is Manufactured -->
+      <section aria-labelledby="manufacturing-heading" class="border-t border-light-outline-variant bg-light-surface-container-low">
+        <div class="max-w-7xl mx-auto px-page-margin py-section flex flex-col gap-gutter-xl">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs max-w-2xl">
+              <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">Zero-plastic production</span>
+              <h2 id="manufacturing-heading" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                How each vessel is manufactured
+              </h2>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Every 500 ml bottle, 1 L bottle, and coffee cup is formed in four closed-loop stages using agricultural fibers and botanical wax—never petroleum resins.
+              </p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-md bg-light-surface-container-lowest border border-light-outline-variant rounded px-gutter-md py-gutter-sm">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Water recycled:</span>
+                <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">94%</span>
+              </div>
+              <span class="text-light-outline-variant" aria-hidden="true">·</span>
+              <div class="flex items-center gap-gutter-xs">
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Press temp:</span>
+                <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">185 °C</span>
+              </div>
+              <span class="text-light-outline-variant" aria-hidden="true">·</span>
+              <div class="flex items-center gap-gutter-xs">
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">PFAS / Plastic:</span>
+                <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">0%</span>
+              </div>
+            </div>
+          </div>
+
+          <ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <li class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">Stage 1</span>
+                  <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">water_drop</span>
+                </div>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">
+                  Fiber pulping &amp; blending
+                </h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                  Unbleached FSC paper pulp is hydropulped in closed-loop water vats and blended with crushed sugarcane bagasse and bamboo fibers without chlorine bleach.
+                </p>
+              </div>
+              <span class="font-mono text-mono-md text-light-on-surface-variant pt-gutter-sm border-t border-light-outline-variant" data-design-text-token="mono-md">55% pulp · 35% cane &amp; bamboo</span>
+            </li>
+
+            <li class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">Stage 2</span>
+                  <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">precision_manufacturing</span>
+                </div>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">
+                  High-heat thermo-molding
+                </h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                  Wet fiber slurry is vacuum-formed and pressed at 185 °C in precision molds, bonding cellulose fibers into a rigid, impact-resistant wall.
+                </p>
+              </div>
+              <span class="font-mono text-mono-md text-light-on-surface-variant pt-gutter-sm border-t border-light-outline-variant tabular-nums" data-design-text-token="mono-md">2.4 mm wall density</span>
+            </li>
+
+            <li class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">Stage 3</span>
+                  <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">eco</span>
+                </div>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">
+                  Botanical wax barrier
+                </h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                  Interior surfaces receive a food-grade carnauba plant-wax mist that blocks moisture absorption without PFAS, BPA, or plastic film liners.
+                </p>
+              </div>
+              <span class="font-mono text-mono-md text-light-on-surface-variant pt-gutter-sm border-t border-light-outline-variant" data-design-text-token="mono-md">Food-safe · Repulpable</span>
+            </li>
+
+            <li class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">Stage 4</span>
+                  <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">verified</span>
+                </div>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">
+                  Bamboo cap &amp; leak test
+                </h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                  Turned bamboo collars and natural cork gaskets are fitted, pressure-tested for 120–150+ washes, and packed in recycled kraft.
+                </p>
+              </div>
+              <span class="font-mono text-mono-md text-light-on-surface-variant pt-gutter-sm border-t border-light-outline-variant tabular-nums" data-design-text-token="mono-md">100% leak-checked</span>
+            </li>
+          </ol>
+        </div>
+      </section>
+    </main>
+
+    <!-- Compact Footer (Shell Parity) -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-low">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">eco</span>
+          <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">SolaVessel</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">· Paper pulp, bamboo &amp; sugarcane drinkware</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-md font-mono text-mono-md text-light-on-surface-variant">
+          <span data-design-text-token="mono-md">FSC Pulp</span>
+          <span data-design-text-token="mono-md">PFAS-Free</span>
+          <span data-design-text-token="mono-md">Curbside Recyclable</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Slide-over Bag Summary Drawer -->
+    <aside id="bag-drawer" hidden aria-label="Shopping bag" class="fixed inset-y-0 right-0 z-40 w-full max-w-sm bg-light-surface-container-lowest border-l border-light-outline-variant flex flex-col justify-between p-gutter-lg">
+      <div class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between pb-gutter-md border-b border-light-outline-variant">
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Your bag</h2>
+          <button id="bag-close-btn" type="button" aria-label="Close shopping bag" class="inline-flex items-center justify-center w-9 h-9 rounded border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <ul id="bag-items-list" class="flex flex-col gap-gutter-sm">
+          <li class="font-body text-body-md text-light-on-surface-variant py-gutter-md">
+            <span data-design-text-token="body-md">Your bag is empty. Select a vessel above to add it to your bag.</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Subtotal</span>
+          <span id="bag-subtotal" class="font-mono text-title-lg text-light-on-surface font-bold tabular-nums" data-design-text-token="title-lg">₹0</span>
+        </div>
+        <button type="button" class="w-full py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Proceed to checkout</span>
+        </button>
+      </div>
+    </aside>
+  </div>
+
+  <script data-stitch-original-script="9bb9bcc7653ddae7===../../images/bottle_500ml.jpg|||71c6371116a9d943===../../images/bottle_1l.jpg|||53c9d3b75b39d682===../../images/paper_coffee_cups.jpg">
+    (function () {
+      var vessels = {
+        '500ml': {
+          name: 'Daily Field Bottle — 500 ml',
+          shortName: 'Daily Field Bottle (500 ml)',
+          price: 30,
+          origin: 'Bamboo & Paper Pulp',
+          spec: '142 g · 120+ washes · Leakproof cork cap',
+          desc: 'Compact commuter vessel heat-pressed from unbleached paper pulp and bamboo fiber. Designed to replace hundreds of single-use plastic bottles, then repulp cleanly in standard paper recycling.',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrDs7lKDENDQG1Xn8C5x_kz3oT1_eI5QbjaU7xnXrIwYm0edfIEGnidwAOY3tUrNI_K3Dbg7XdBkG_RBCYjXCc5bSYyC_P9G4zajkt1oPX3esm4wI0O_ZlSAuMCuKxVF7X0HWX0UiTmmXtzlVZH8p8zzITHXSI8uuQenwbvNoQw4dI01qv5X6ZZytGMnOvNH1peb7hc4hHg3EGeo4djSN54T8Zzasu_VTPZTNhBJyHH-R4hT7-oA',
+          dims: '195 × 68 mm',
+          lining: 'Plant-wax (PFAS-free)',
+          care: 'Warm hand wash',
+          eol: 'Paper bin / compost'
+        },
+        '1l': {
+          name: 'All-Day Studio Bottle — 1 L',
+          shortName: 'All-Day Studio Bottle (1 L)',
+          price: 60,
+          origin: 'Sugarcane & Bamboo',
+          spec: '210 g · 150+ washes · Wide 42 mm mouth',
+          desc: 'Full-day desk and trail bottle reinforced with dense sugarcane bagasse fibers. Holds twice the water with half the refills and breaks down cleanly in paper recycling.',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrAydPUxJkmRNCp0cz6zI6ALnPiJv9angyYBAMdYVBldR58HN5FEb7TxYD8dk-MFR5ZvoGPU1zUK3VpiI_gzXqdjQdQ-KRARq1gb7lH46piX5CMuzLVpx9L0wJJGyF6leBKHGUCJNjLldaJoLSLojfY18yorDVXsWwR3XzJeGVWfwuUpup9KBpafR8_OL2TfR98Tk-XCysAonI99jprTVSjDw165SA8UOvO7uzdRYeyKsNaT',
+          dims: '248 × 84 mm',
+          lining: 'Plant-wax (PFAS-free)',
+          care: 'Warm hand wash',
+          eol: 'Paper bin / compost'
+        },
+        'cups': {
+          name: 'Reusable Paper Coffee Cups — 12 oz (6-pack)',
+          shortName: 'Paper Coffee Cups (6-pack)',
+          price: 45,
+          origin: 'Paper Pulp & Sugarcane',
+          spec: '355 ml · 40+ washes each · Thermal double wall',
+          desc: 'Double-walled reusable coffee cups pressed from unbleached paper pulp and heat-resistant sugarcane bagasse. Rinse and reuse for weeks, then recycle curbside.',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrAZ8z9cT81iNDys7Z-Yp_dcSH7D6JMt_FA3Tcs0hYOkSsIPIrW8DMyRSYqcoa8_Bg_RHM7YgpH-pwPn3OOW1GU7qfIlqnVLjAW4FGbNm3sr68XF24Rks7po_AxRfPW6E4rsxFIUMFxvJgFuaaZXHjXlY0JGGzKuwODZB5ddX2Hq1D9Y2_TeXWMm4Vb5ByObnOFyRgoizRThvl1gqSD-z5wEJfd8h9r3s7L5QBP5jJWY7LPVdEvTLbR1jbtw',
+          dims: '112 × 88 mm',
+          lining: 'Carnauba plant-wax',
+          care: 'Hand rinse after use',
+          eol: 'Curbside paper bin'
+        }
+      };
+
+      var activeKey = '500ml';
+      var qty = 1;
+      var bag = [];
+
+      var detailImg = document.getElementById('detail-image');
+      var detailTitle = document.getElementById('detail-title');
+      var detailOrigin = document.getElementById('detail-origin-tag');
+      var detailPrice = document.getElementById('detail-price');
+      var detailSpec = document.getElementById('detail-spec-line');
+      var detailDesc = document.getElementById('detail-desc');
+      var specDims = document.getElementById('spec-dims');
+      var specLining = document.getElementById('spec-lining');
+      var specCare = document.getElementById('spec-care');
+      var specEol = document.getElementById('spec-eol');
+      var qtyValue = document.getElementById('qty-value');
+      var addLabel = document.getElementById('detail-add-label');
+
+      function updateAddLabel() {
+        var v = vessels[activeKey];
+        addLabel.textContent = 'Add to bag — ₹' + (v.price * qty);
+      }
+
+      function selectVessel(key) {
+        activeKey = key;
+        var v = vessels[key];
+        detailImg.src = v.image;
+        detailImg.alt = v.name;
+        detailTitle.textContent = v.name;
+        detailOrigin.textContent = v.origin;
+        detailPrice.textContent = '₹' + v.price;
+        detailSpec.textContent = v.spec;
+        detailDesc.textContent = v.desc;
+        specDims.textContent = v.dims;
+        specLining.textContent = v.lining;
+        specCare.textContent = v.care;
+        specEol.textContent = v.eol;
+        updateAddLabel();
+
+        document.querySelectorAll('.vessel-thumb').forEach(function (btn) {
+          var active = btn.getAttribute('data-vessel') === key;
+          btn.classList.toggle('border-light-primary', active);
+          btn.classList.toggle('border-light-outline-variant', !active);
+        });
+
+        document.querySelectorAll('.vessel-pill').forEach(function (btn) {
+          var active = btn.getAttribute('data-vessel') === key;
+          btn.classList.toggle('bg-light-primary', active);
+          btn.classList.toggle('text-light-on-primary', active);
+          btn.classList.toggle('border-light-primary', active);
+          btn.classList.toggle('bg-light-surface-container-lowest', !active);
+          btn.classList.toggle('text-light-on-surface', !active);
+          btn.classList.toggle('border-light-outline-variant', !active);
+        });
+      }
+
+      document.querySelectorAll('[data-vessel]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          selectVessel(btn.getAttribute('data-vessel'));
+        });
+      });
+
+      document.getElementById('qty-dec').addEventListener('click', function () {
+        if (qty > 1) {
+          qty -= 1;
+          qtyValue.textContent = String(qty);
+          updateAddLabel();
+        }
+      });
+
+      document.getElementById('qty-inc').addEventListener('click', function () {
+        qty += 1;
+        qtyValue.textContent = String(qty);
+        updateAddLabel();
+      });
+
+      // Eco-Impact Timeframe Switcher
+      var horizons = {
+        '1m': { avoided: '15', plastic: '0.3 kg', carbon: '68%' },
+        '6m': { avoided: '90', plastic: '1.8 kg', carbon: '68%' },
+        '1y': { avoided: '180', plastic: '3.6 kg', carbon: '68%' }
+      };
+
+      var impactAvoided = document.getElementById('impact-avoided');
+      var impactPlastic = document.getElementById('impact-plastic');
+      var impactCarbon = document.getElementById('impact-carbon');
+
+      document.querySelectorAll('.horizon-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var key = btn.getAttribute('data-horizon');
+          var h = horizons[key];
+          impactAvoided.textContent = h.avoided;
+          impactPlastic.textContent = h.plastic;
+          impactCarbon.textContent = h.carbon;
+
+          document.querySelectorAll('.horizon-btn').forEach(function (b) {
+            var active = b === btn;
+            b.classList.toggle('bg-light-surface-container-lowest', active);
+            b.classList.toggle('text-light-on-surface', active);
+            b.classList.toggle('border', active);
+            b.classList.toggle('border-light-outline-variant', active);
+            b.classList.toggle('text-light-on-surface-variant', !active);
+          });
+        });
+      });
+
+      // Bag Drawer
+      var bagToggleBtn = document.getElementById('bag-toggle-btn');
+      var bagCloseBtn = document.getElementById('bag-close-btn');
+      var bagDrawer = document.getElementById('bag-drawer');
+      var bagCountText = document.getElementById('bag-count-text');
+      var bagItemsList = document.getElementById('bag-items-list');
+      var bagSubtotal = document.getElementById('bag-subtotal');
+
+      function renderBag() {
+        var totalQty = 0;
+        var totalCost = 0;
+        bag.forEach(function (item) {
+          totalQty += item.qty;
+          totalCost += item.qty * item.price;
+        });
+        bagCountText.textContent = String(totalQty);
+        bagSubtotal.textContent = '₹' + totalCost;
+
+        if (bag.length === 0) {
+          bagItemsList.innerHTML = '<li class="font-body text-body-md text-light-on-surface-variant py-gutter-md"><span data-design-text-token="body-md">Your bag is empty. Select a vessel above to add it to your bag.</span></li>';
+          return;
+        }
+
+        bagItemsList.innerHTML = bag.map(function (item) {
+          return '<li class="flex items-center justify-between gap-gutter-sm py-gutter-sm border-b border-light-outline-variant">' +
+            '<div>' +
+            '<p class="font-title text-title-md text-light-on-surface">' + item.name + '</p>' +
+            '<p class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">Qty ' + item.qty + '</p>' +
+            '</div>' +
+            '<span class="font-mono text-mono-md text-light-on-surface font-bold tabular-nums">₹' + (item.qty * item.price) + '</span>' +
+            '</li>';
+        }).join('');
+      }
+
+      document.getElementById('detail-add-btn').addEventListener('click', function () {
+        var v = vessels[activeKey];
+        var existing = bag.find(function (i) { return i.name === v.shortName; });
+        if (existing) {
+          existing.qty += qty;
+        } else {
+          bag.push({ name: v.shortName, price: v.price, qty: qty });
+        }
+        renderBag();
+        bagDrawer.removeAttribute('hidden');
+        bagToggleBtn.setAttribute('aria-expanded', 'true');
+      });
+
+      bagToggleBtn.addEventListener('click', function () {
+        var isHidden = bagDrawer.hasAttribute('hidden');
+        if (isHidden) {
+          bagDrawer.removeAttribute('hidden');
+          bagToggleBtn.setAttribute('aria-expanded', 'true');
+        } else {
+          bagDrawer.setAttribute('hidden', '');
+          bagToggleBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+
+      bagCloseBtn.addEventListener('click', function () {
+        bagDrawer.setAttribute('hidden', '');
+        bagToggleBtn.setAttribute('aria-expanded', 'false');
+      });
+    })();
+  </script>
+
+
+</body></html>
